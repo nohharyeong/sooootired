@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-secondary-container":"#fefcff","error":"#ba1a1a","secondary":"#0051d5","on-secondary-fixed":"#00174b","surface-variant":"#d3e4fe","surface-container-lowest":"#ffffff","background":"#f8f9ff","surface-container":"#e5eeff","tertiary-fixed-dim":"#ffb690","surface-container-high":"#dce9ff","secondary-container":"#316bf3","surface-dim":"#cbdbf5","on-tertiary":"#ffffff","on-tertiary-fixed-variant":"#783200","outline":"#74777e","tertiary":"#240a00","surface-tint":"#4a5f7f","on-background":"#0b1c30","surface-bright":"#f8f9ff","secondary-fixed":"#dbe1ff","surface-container-highest":"#d3e4fe","on-error":"#ffffff","on-surface":"#0b1c30","on-error-container":"#93000a","on-tertiary-fixed":"#341100","primary-fixed":"#d4e3ff","on-primary-container":"#798fb1","on-tertiary-container":"#e86701","primary-container":"#0f2744","outline-variant":"#c4c6ce","surface-container-low":"#eff4ff","on-secondary":"#ffffff","inverse-on-surface":"#eaf1ff","inverse-primary":"#b2c8ed","error-container":"#ffdad6","tertiary-fixed":"#ffdbca","primary":"#001229","secondary-fixed-dim":"#b4c5ff","on-primary-fixed":"#021c39","on-primary-fixed-variant":"#324866","surface":"#f8f9ff","primary-fixed-dim":"#b2c8ed","tertiary-container":"#451900","on-primary":"#ffffff","on-secondary-fixed-variant":"#003ea8","inverse-surface":"#213145","on-surface-variant":"#44474d"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"space-xs":"0.25rem","gutter-mobile":"0.75rem","space-md":"1rem","margin":"2rem","space-lg":"1.5rem","margin-mobile":"1rem","gutter":"1.25rem","space-sm":"0.5rem","space-xl":"2.25rem"},fontFamily:{"headline-lg":["Hanken Grotesk"],"display":["Hanken Grotesk"],"body-lg":["Hanken Grotesk"],"body-md":["Hanken Grotesk"],"headline-sm":["Hanken Grotesk"],"label-md":["Hanken Grotesk"],"body-sm":["Hanken Grotesk"],"label-lg":["Hanken Grotesk"],"label-sm":["Hanken Grotesk"],"headline-md":["Hanken Grotesk"],"headline-lg-mobile":["Hanken Grotesk"],"title-md":["Hanken Grotesk"]},fontSize:{"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"display":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"800"}],"body-lg":["16px",{"lineHeight":"26px","letterSpacing":"0","fontWeight":"400"}],"body-md":["14px",{"lineHeight":"22px","letterSpacing":"0","fontWeight":"400"}],"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"18px","letterSpacing":"0","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-lg-mobile":["26px",{"lineHeight":"34px","letterSpacing":"-0.01em","fontWeight":"700"}],"title-md":["18px",{"lineHeight":"26px","letterSpacing":"-0.005em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(15,39,68,0.06)]"><div class="h-20 max-w-7xl mx-auto px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-sm" data-path="overview" href="#"><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight">일조각</span><span class="font-label-sm text-label-sm text-on-surface-variant">경남 소기업 AI 인력 플랫폼</span></div></a><div class="hidden xl:flex items-center gap-space-xs px-space-sm py-1 bg-surface-container-low rounded-full"><span class="material-symbols-outlined text-secondary text-sm">location_on</span><span class="font-label-md text-label-md text-secondary font-bold">경남 권역 매칭망 가동중</span><span class="font-label-sm text-label-sm text-on-surface-variant">(창원·김해·진주·양산)</span></div></div><nav class="hidden lg:flex items-center gap-space-xs" data-active-classes="bg-surface-container-high text-on-surface font-headline-sm rounded-lg"><a aria-current="page" class="px-space-md py-space-sm transition-colors bg-surface-container-high text-on-surface font-headline-sm rounded-lg" data-path="quick-job-request" href="quick-job-request.html">표준 업무 원클릭 의뢰</a><a class="px-space-md py-space-sm text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container-low hover:text-on-surface transition-colors rounded-lg" data-path="ai-talent-matching" href="ai-talent-matching.html">AI 맞춤 인재 추천 &amp; 분석</a><a class="px-space-md py-space-sm text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container-low hover:text-on-surface transition-colors rounded-lg" data-path="gyeongnam-talent-pool" href="gyeongnam-talent-pool.html">시니어·경력단절 인재풀</a><a class="px-space-md py-space-sm text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container-low hover:text-on-surface transition-colors rounded-lg" data-path="work-assignment-and-ops" href="work-assignment-and-ops.html">배정 및 업무 운영 관리</a></nav><div class="flex items-center gap-space-md"><button class="relative p-space-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low rounded-full transition-colors" type="button"><span class="material-symbols-outlined">notifications</span><span class="absolute top-2 right-2 w-2 h-2 bg-on-tertiary-container rounded-full"></span></button><div class="hidden sm:flex items-center gap-space-sm pl-space-sm py-1 bg-surface-container-lowest rounded-full shadow-[0_1px_4px_rgba(15,39,68,0.05)]"><div class="flex flex-col text-right pl-space-sm"><span class="font-label-md text-label-md text-on-surface font-bold">창원 성산정밀 박대표님</span><span class="font-label-sm text-label-sm text-secondary">성산구 산업단지 회원</span></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrD1IW45pOkfbYWBKtLcLoc5C7uOg33n7tTchT7m-MALGJPv0Jui7DCvdSExqzlkqR2YGdtknU31ST1jrpLjwXgtkTHy11GETJZeImlzZNHqEN9ma9kQ9huC62xBr-nUqyLZjhFDDmMEcU1en1L8tddOsZqEBymGFreY9QN_Bv9hwTo3c5vR8BWhihY9-PhBu4lN1JZx1cZOlbo6KlFxlc-vbIqvVfM0r8giz9I11xOv"></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-140px)]"><div class="flex flex-col w-full">
+<!-- Top Stat Ticker Banner -->
+<section class="w-full bg-primary text-on-primary">
+<div class="max-w-7xl mx-auto px-margin py-space-lg">
+<div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-space-lg">
+<div class="flex flex-col space-y-space-xs max-w-2xl">
+<div class="inline-flex items-center gap-space-xs px-space-sm py-0.5 rounded-full bg-surface-container-high/20 w-fit">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-surface-variant font-bold tracking-wider uppercase">Gyeongnam Fast Workforce Engine</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-primary tracking-tight">
+            클릭 몇 번으로 경남 지역 검증 인재를 <span class="text-secondary-fixed">3시간 내</span> 즉시 배정
+          </h1>
+<p class="font-body-md text-body-md text-on-primary-container">
+            창원·김해 기계제조, 양산 물류, 진주 바이오 공단 소기업을 위한 지자체 인증 시니어 기술자 및 경력단절 전문인력 즉시 파견망
+          </p>
+</div>
+<!-- 3 Key Metric Stats -->
+<div class="grid grid-cols-3 gap-space-md bg-primary-container/80 rounded-xl p-space-md shadow-sm">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-primary-container flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-secondary-fixed">verified</span> 오늘 매칭률
+            </span>
+<span class="font-headline-md text-headline-md text-on-primary font-bold">98.4%</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed-dim">전일 대비 +1.2%</span>
+</div>
+<div class="flex flex-col border-l border-outline/20 pl-space-md">
+<span class="font-label-sm text-label-sm text-on-primary-container flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-tertiary-fixed-dim">timer</span> 평균 소요
+            </span>
+<span class="font-headline-md text-headline-md text-tertiary-fixed-dim font-bold">18분</span>
+<span class="font-label-sm text-label-sm text-on-primary-container">수락 완료 기준</span>
+</div>
+<div class="flex flex-col border-l border-outline/20 pl-space-md">
+<span class="font-label-sm text-label-sm text-on-primary-container flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-secondary-fixed">group</span> 즉시대기 인재
+            </span>
+<span class="font-headline-md text-headline-md text-on-primary font-bold">1,420명</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed-dim">창원 612 / 김해 418</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Workflow Layout (12-Column Grid) -->
+<section class="max-w-7xl mx-auto w-full px-margin py-space-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- LEFT & CENTER DISPATCH AREA (7 Cols) -->
+<div class="lg:col-span-8 flex flex-col space-y-space-xl">
+<!-- [핵심 기능 1] 표준 업무 원클릭 프리셋 -->
+<div class="flex flex-col space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-2.5 h-6 bg-secondary rounded-full"></span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">경남 기업 빈출 표준 업무 템플릿</h2>
+</div>
+<span class="font-label-md text-label-md text-secondary font-bold flex items-center gap-1 cursor-pointer">
+<span class="material-symbols-outlined text-sm">tune</span> 템플릿 맞춤 저장
+            </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant -mt-2">
+            반복되는 긴급 업무를 원클릭으로 선택하세요. 시간당 표준 임금 및 경남 권역 추천 숙련 풀이 자동 로드됩니다.
+          </p>
+<!-- Preset Cards Carousel / Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-space-md" id="presetContainer">
+<!-- Preset Card 1 -->
+<div class="preset-card group relative bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-all cursor-pointer border border-transparent hover:border-secondary flex flex-col justify-between h-full" onclick="selectPreset('제조/품질 검수 보조', '창원·김해 기계공단 정밀측정 및 버 제거', 18000, 'on-site', ['정밀측정 버니어', '기계가공 경력', '도면 기초독도'])">
+<div class="flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-space-xs py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold">기계제조 특화</span>
+<span class="material-symbols-outlined text-secondary text-sm">precision_manufacturing</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface group-hover:text-secondary transition-colors">제조/품질 검수 보조</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">사출·가공 후 표면 버(Burr) 제거, 조립 라인 육안 및 마이크로미터 치수 검사</p>
+</div>
+<div class="pt-space-md mt-space-md border-t border-surface-container">
+<div class="flex items-baseline justify-between mb-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">표준 시급</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">18,000<span class="text-xs font-normal">원</span></span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>예상 매칭: <strong>14분</strong></span>
+<span class="text-secondary font-bold">원클릭 선택 →</span>
+</div>
+</div>
+</div>
+<!-- Preset Card 2 -->
+<div class="preset-card group relative bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-all cursor-pointer border border-transparent hover:border-secondary flex flex-col justify-between h-full" onclick="selectPreset('회계·경리 결산 및 세금계산서', '경력 5년+ 경력단절 여성 재취업 풀 우선 매칭', 22000, 'remote', ['더존 SmartA', '전산회계 1급', '원천세 신고'])">
+<div class="flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-space-xs py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold">경단 전문직 연계</span>
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-sm">account_balance_wallet</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface group-hover:text-secondary transition-colors">회계·경리 결산 보조</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">전자세금계산서 대량 역발행, 월말 부가세 자료 취합 및 영수증 전표 전산 입력</p>
+</div>
+<div class="pt-space-md mt-space-md border-t border-surface-container">
+<div class="flex items-baseline justify-between mb-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">표준 시급</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">22,000<span class="text-xs font-normal">원</span></span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>예상 매칭: <strong>9분 (원격)</strong></span>
+<span class="text-secondary font-bold">원클릭 선택 →</span>
+</div>
+</div>
+</div>
+<!-- Preset Card 3 -->
+<div class="preset-card group relative bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-all cursor-pointer border border-transparent hover:border-secondary flex flex-col justify-between h-full" onclick="selectPreset('물류 패키징 &amp; 긴급 출고', '양산IC / 진주 상평 물류 거점 단기 집중', 16500, 'on-site', ['입출고 바코드 검수', '박스 패키징', '지게차 3톤미만'])">
+<div class="flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-space-xs py-0.5 rounded-full bg-surface-container-high text-secondary font-label-sm text-label-sm font-bold">물류 긴급</span>
+<span class="material-symbols-outlined text-secondary text-sm">inventory_2</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface group-hover:text-secondary transition-colors">물류 패키징 &amp; 긴급 출고</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">긴급 선적 납기 대응 파렛트 래핑, 완충재 포장, 택배 송장 바코드 대조</p>
+</div>
+<div class="pt-space-md mt-space-md border-t border-surface-container">
+<div class="flex items-baseline justify-between mb-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">표준 시급</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">16,500<span class="text-xs font-normal">원</span></span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>예상 매칭: <strong>11분</strong></span>
+<span class="text-secondary font-bold">원클릭 선택 →</span>
+</div>
+</div>
+</div>
+<!-- Preset Card 4 -->
+<div class="preset-card group relative bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-all cursor-pointer border border-transparent hover:border-secondary flex flex-col justify-between h-full" onclick="selectPreset('CAD 2D 도면 수정 및 데이터화', '중공업 은퇴 시니어 엔지니어링 마스터 매칭', 25000, 'remote', ['AutoCAD 2D/3D', '금형도면 수정', '부품 리스트 전산화'])">
+<div class="flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-space-xs py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-bold">시니어 장인 기술</span>
+<span class="material-symbols-outlined text-primary text-sm">draw</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface group-hover:text-secondary transition-colors">CAD 도면 수정 &amp; 데이터화</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">손도면 전산 캐드화, 가공 치수 수정 공차 표기 및 부품명세서(BOM) 작성</p>
+</div>
+<div class="pt-space-md mt-space-md border-t border-surface-container">
+<div class="flex items-baseline justify-between mb-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">표준 시급</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">25,000<span class="text-xs font-normal">원</span></span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>예상 매칭: <strong>21분</strong></span>
+<span class="text-secondary font-bold">원클릭 선택 →</span>
+</div>
+</div>
+</div>
+<!-- Preset Card 5 -->
+<div class="preset-card group relative bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-all cursor-pointer border border-transparent hover:border-secondary flex flex-col justify-between h-full" onclick="selectPreset('정부지원사업 증빙 서류 정리', '경남테크노파크/중진공 과제 실적 증빙 정형화', 19000, 'remote', ['한글/HWP 양식', '사업비 지출증빙', '스캔/PDF 라벨링'])">
+<div class="flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-space-xs py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-bold">행정 사무 대행</span>
+<span class="material-symbols-outlined text-secondary text-sm">description</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface group-hover:text-secondary transition-colors">정부지원사업 서류 정리</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">R&amp;D 지원사업 바우처 정산, 거래내역서 취합 및 검수조서 바인더 편철</p>
+</div>
+<div class="pt-space-md mt-space-md border-t border-surface-container">
+<div class="flex items-baseline justify-between mb-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">표준 시급</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">19,000<span class="text-xs font-normal">원</span></span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>예상 매칭: <strong>16분</strong></span>
+<span class="text-secondary font-bold">원클릭 선택 →</span>
+</div>
+</div>
+</div>
+<!-- Custom Request Blank Preset -->
+<div class="preset-card bg-surface-container-low p-space-md rounded-xl shadow-sm hover:bg-surface-container transition-all cursor-pointer flex flex-col items-center justify-center text-center h-full min-h-[190px]" onclick="resetCustomPreset()">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center text-secondary mb-space-xs">
+<span class="material-symbols-outlined text-2xl">add_circle</span>
+</div>
+<span class="font-title-md text-title-md text-on-surface">기타 맞춤 업무 직접 작성</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">우리 회사만의 상세 직무 입력</span>
+</div>
+</div>
+</div>
+<!-- [핵심 기능 2] 기업 업무 요청 시간 & 근무 조건 상세 입력기 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col space-y-space-lg">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pb-space-sm border-b border-surface-container">
+<div class="flex items-center gap-space-sm">
+<span class="w-2.5 h-6 bg-secondary-container rounded-full"></span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">의뢰 상세 요건 설정</h2>
+</div>
+<!-- 업무 형태 토글 Segment -->
+<div class="inline-flex p-1 bg-surface-container-low rounded-lg">
+<button class="px-space-md py-1.5 rounded-md font-label-md text-label-md transition-all bg-primary text-on-primary shadow-sm flex items-center gap-1.5" id="toggleOnSite" onclick="setWorkType('on-site')" type="button">
+<span class="material-symbols-outlined text-sm">pin_drop</span> 현장 출근 (경남 사업장)
+              </button>
+<button class="px-space-md py-1.5 rounded-md font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface flex items-center gap-1.5" id="toggleRemote" onclick="setWorkType('remote')" type="button">
+<span class="material-symbols-outlined text-sm">laptop_mac</span> 원격 재택 (데이터/회계)
+              </button>
+</div>
+</div>
+<!-- Step 1: 직무명 및 설명 -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="flex flex-col space-y-space-xs">
+<label class="font-label-md text-label-md text-on-surface font-bold" for="jobTitle">의뢰 업무 명칭</label>
+<input class="h-12 px-space-md rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md focus:outline-none focus:border-secondary focus:ring-2 focus:ring-secondary/20 transition-all" id="jobTitle" placeholder="예: 알루미늄 가공품 치수 측정 및 포장" type="text" value="제조/품질 검수 보조">
+</div>
+<!-- 경남 세부 지역 선택 -->
+<div class="flex flex-col space-y-space-xs" id="regionSelectorWrapper">
+<label class="font-label-md text-label-md text-on-surface font-bold flex justify-between" for="regionSelect">
+<span>근무 사업장 소재지 (경남)</span>
+<span class="font-label-sm text-label-sm text-secondary font-normal">반경 10km 이내 인재 우선 배정</span>
+</label>
+<div class="grid grid-cols-2 gap-space-xs">
+<select class="h-12 px-space-md rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md focus:outline-none focus:border-secondary focus:ring-2 focus:ring-secondary/20 transition-all" id="regionSelect" onchange="updateLocationMap()">
+<option value="창원시 성산구">창원시 성산구 (국가산단)</option>
+<option value="창원시 의창구">창원시 의창구 (차룡단지)</option>
+<option value="창원시 마산회원구">창원시 마산회원구 (자유무역)</option>
+<option value="김해시 주촌면">김해시 주촌면 (골든루트산단)</option>
+<option value="김해시 진영읍">김해시 진영읍 (본산농공)</option>
+<option value="진주시 정촌면">진주시 정촌면 (뿌리산업단지)</option>
+<option value="진주시 상대동">진주시 상대동 (상평일반산단)</option>
+<option value="양산시 유산동">양산시 유산동 (유산일반산단)</option>
+</select>
+<input class="h-12 px-space-md rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md focus:outline-none focus:border-secondary focus:ring-2 focus:ring-secondary/20 transition-all" id="detailAddress" placeholder="상세 공장/사무실 주소 (예: 4공구 성산정밀)" type="text" value="웅남로 251번길 14">
+</div>
+</div>
+</div>
+<!-- Interactive Timetable & Shift Selector -->
+<div class="flex flex-col space-y-space-sm">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs">
+<label class="font-label-md text-label-md text-on-surface font-bold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-sm">calendar_month</span>
+                근무 희망 일자 및 시간 블록 선택
+              </label>
+<span class="font-label-sm text-label-sm text-on-surface-variant">
+                선택된 총 투입 시간: <strong class="text-secondary font-headline-sm" id="totalWorkHoursText">4</strong>시간
+              </span>
+</div>
+<!-- Date Fast Picker (Today, Tomorrow, Day after) -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-xs mb-space-xs">
+<button class="date-chip py-2 px-space-sm rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md text-center border border-secondary shadow-sm" onclick="setDate(0)" type="button">
+                오늘 (10/24 목) <span class="block text-secondary text-label-sm">당일 즉시배정</span>
+</button>
+<button class="date-chip py-2 px-space-sm rounded-lg bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md text-center border border-outline-variant hover:border-secondary" onclick="setDate(1)" type="button">
+                내일 (10/25 금) <span class="block text-on-surface-variant text-label-sm">사전 예약</span>
+</button>
+<button class="date-chip py-2 px-space-sm rounded-lg bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md text-center border border-outline-variant hover:border-secondary" onclick="setDate(2)" type="button">
+                주말 (10/26 토) <span class="block text-on-surface-variant text-label-sm">주말 할증 없음</span>
+</button>
+<button class="date-chip py-2 px-space-sm rounded-lg bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md text-center border border-outline-variant hover:border-secondary" onclick="setDate(3)" type="button">
+                날짜 직접 지정... <span class="block text-on-surface-variant text-label-sm">다일정 지원</span>
+</button>
+</div>
+<!-- Preset Shift Range Buttons -->
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant mr-1">추천 타임대:</span>
+<button class="shift-btn px-space-sm py-1 bg-surface-container-low hover:bg-surface-container text-on-surface font-label-sm text-label-sm rounded-md transition-colors" onclick="applyShift('morning')" type="button">
+                오전 집중 (09:00~13:00 / 4h)
+              </button>
+<button class="shift-btn px-space-sm py-1 bg-secondary text-on-secondary font-label-sm text-label-sm rounded-md transition-colors" onclick="applyShift('afternoon')" type="button">
+                오후 표준 (13:00~17:00 / 4h)
+              </button>
+<button class="shift-btn px-space-sm py-1 bg-surface-container-low hover:bg-surface-container text-on-surface font-label-sm text-label-sm rounded-md transition-colors" onclick="applyShift('full')" type="button">
+                종일 전일제 (09:00~18:00 / 8h)
+              </button>
+<button class="shift-btn px-space-sm py-1 bg-surface-container-low hover:bg-surface-container text-on-surface font-label-sm text-label-sm rounded-md transition-colors" onclick="applyShift('evening')" type="button">
+                야간/잔업 (18:00~22:00 / 4h)
+              </button>
+</div>
+<!-- Visual 30-min Block Matrix (09:00 to 18:00) -->
+<div class="w-full bg-surface-container-low/60 p-space-sm rounded-lg mt-space-xs">
+<div class="grid grid-cols-6 sm:grid-cols-9 md:grid-cols-18 gap-1" id="timeGrid">
+<!-- Javascript will render 18 blocks (09:00 ~ 18:00 in 30m steps) -->
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm pt-space-xs px-1">
+<span>09:00 (오전)</span>
+<span>12:00 (점심)</span>
+<span>15:00 (오후)</span>
+<span>18:00 (마감)</span>
+</div>
+</div>
+</div>
+<!-- Step 3: 필요 역량 및 자격 요건 태그 선택기 -->
+<div class="flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-on-surface font-bold">필요 역량 및 우대 자격 (다중 선택)</label>
+<span class="font-label-sm text-label-sm text-on-surface-variant">자격 검증된 지역 인재에게 알림 발송</span>
+</div>
+<div class="flex flex-wrap gap-space-xs pt-1" id="skillTagsContainer">
+<button class="skill-tag active px-space-sm py-1.5 rounded-full font-label-sm text-label-sm flex items-center gap-1 bg-secondary text-on-secondary shadow-sm transition-all" onclick="toggleSkillTag(this)" type="button">
+<span class="material-symbols-outlined text-xs">check</span> 정밀측정 버니어
+              </button>
+<button class="skill-tag active px-space-sm py-1.5 rounded-full font-label-sm text-label-sm flex items-center gap-1 bg-secondary text-on-secondary shadow-sm transition-all" onclick="toggleSkillTag(this)" type="button">
+<span class="material-symbols-outlined text-xs">check</span> 기계가공 경력
+              </button>
+<button class="skill-tag active px-space-sm py-1.5 rounded-full font-label-sm text-label-sm flex items-center gap-1 bg-secondary text-on-secondary shadow-sm transition-all" onclick="toggleSkillTag(this)" type="button">
+<span class="material-symbols-outlined text-xs">check</span> 도면 기초독도
+              </button>
+<button class="skill-tag px-space-sm py-1.5 rounded-full font-label-sm text-label-sm flex items-center gap-1 bg-surface-container text-on-surface hover:bg-surface-container-high transition-all" onclick="toggleSkillTag(this)" type="button">
+                지게차 면허(3톤미만)
+              </button>
+<button class="skill-tag px-space-sm py-1.5 rounded-full font-label-sm text-label-sm flex items-center gap-1 bg-surface-container text-on-surface hover:bg-surface-container-high transition-all" onclick="toggleSkillTag(this)" type="button">
+                더존 SmartA 능숙
+              </button>
+<button class="skill-tag px-space-sm py-1.5 rounded-full font-label-sm text-label-sm flex items-center gap-1 bg-surface-container text-on-surface hover:bg-surface-container-high transition-all" onclick="toggleSkillTag(this)" type="button">
+                전산회계 1급/2급
+              </button>
+<button class="skill-tag px-space-sm py-1.5 rounded-full font-label-sm text-label-sm flex items-center gap-1 bg-surface-container text-on-surface hover:bg-surface-container-high transition-all" onclick="toggleSkillTag(this)" type="button">
+                인근 거주자 (자차 통근)
+              </button>
+<button class="skill-tag px-space-sm py-1.5 rounded-full font-label-sm text-label-sm flex items-center gap-1 bg-surface-container text-on-surface hover:bg-surface-container-high transition-all" onclick="toggleSkillTag(this)" type="button">
+                + 직접 키워드 추가
+              </button>
+</div>
+</div>
+<!-- Location preview map context indicator -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col sm:flex-row items-center gap-space-md" id="mapContextBox">
+<div class="w-full sm:w-44 h-24 rounded-lg bg-cover bg-center shrink-0 shadow-sm" data-location="Changwon, Gyeongsangnam-do, South Korea" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCQ65nWKFxHQh-rqrjqxFCqZPnn93RaZmpvZmgPfenW2bwHXUU1gxbWxl6ftj79z6jnE99DpxHlCU8FnsuCiqcagNyo9QMFO9X-gDdFlyMHEBhjFkX9UVtqnuuXJk2tP6R_MXOJ0AH0sszP_ODUL4QeJfrQtPfFodW1S_kvkYTh19nibi3D3WzTff3THGJLuLKH8qpHfU2BUSeQh8C9lfOZXjlQmmrqjGjm0DY8Wrw')"></div>
+<div class="flex flex-col space-y-1 w-full min-w-0">
+<div class="flex items-center gap-1 text-secondary font-label-md text-label-md font-bold">
+<span class="material-symbols-outlined text-sm">hub</span> 경남 권역 매칭 반경 분석
+              </div>
+<p class="font-body-sm text-body-sm text-on-surface">
+                선택하신 <strong class="text-primary font-bold" id="locationLabelText">창원시 성산구 국가산단</strong> 인근 3km 내 유휴 숙련 시니어 24명 대기 중.
+              </p>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-secondary">commute</span> 창원대로 인근 버스노선 (101, 103번) 직통 인접
+              </span>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT SIDE: AI 실시간 매칭 분석 & 즉시 의뢰 사이드 패널 (4 Cols) -->
+<div class="lg:col-span-4 flex flex-col space-y-space-md sticky top-24">
+<!-- Live AI Quote & Instant Match Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-md flex flex-col space-y-space-md">
+<!-- AI Realtime Badge -->
+<div class="flex items-center justify-between pb-space-sm border-b border-surface-container">
+<div class="flex items-center gap-space-xs">
+<div class="w-2.5 h-2.5 rounded-full bg-secondary animate-ping"></div>
+<span class="font-label-sm text-label-sm text-secondary font-bold tracking-wide uppercase">AI Real-time Predictor</span>
+</div>
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+              매칭 일치율 <strong class="text-secondary font-bold" id="matchRateText">96%</strong>
+</span>
+</div>
+<!-- Matching Candidate Preview Stack -->
+<div class="flex flex-col space-y-space-xs">
+<span class="font-label-md text-label-md text-on-surface font-bold flex items-center justify-between">
+<span>즉시 호출 가능 1순위 인재 (4명 포착)</span>
+<span class="text-secondary font-label-sm text-label-sm">실시간 갱신</span>
+</span>
+<!-- Candidate Micro Card 1 (Senior Expert) -->
+<div class="p-space-sm rounded-lg bg-surface-container-low/70 flex items-center gap-space-sm">
+<div class="relative shrink-0">
+<img class="w-11 h-11 rounded-full object-cover" data-alt="A portrait photo of a distinguished Korean senior male engineer in his late 50s wearing neat work attire, warm confident expression, clean industrial office background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBv0fgiUS1je84rCbSN5JAtoRYzWi7DQUEigbjrpFVnxqBzoDUYFTGQaWBA7JQDJ5W48XMXhT0HZRVEZWYqjdm2YD6D-HtogLG-OFKxOdgiD5euUBkRscmSxUvi2W7RfhhxYy3ntIogtafI7k8AGiZL1HzNu714U4wnjLn_zQ2j3IlZu-IHIBxhAZBfkXGkY9K0FhEBGwrvFurEOSPdAoh8awbZCg1I7vVBsluLYTs">
+<span class="absolute -bottom-1 -right-1 px-1 bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm rounded-full text-[10px] leading-tight font-bold">시니어</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-bold truncate">김*호 님 (창원 성산구 1.4km)</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">98% 일치</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">기계 가공·품질 경력 28년 · 두산重 은퇴</p>
+</div>
+</div>
+<!-- Candidate Micro Card 2 (Career Restart Professional) -->
+<div class="p-space-sm rounded-lg bg-surface-container-low/70 flex items-center gap-space-sm">
+<div class="relative shrink-0">
+<img class="w-11 h-11 rounded-full object-cover" data-alt="A portrait of a professional Korean woman in her early 40s with a warm professional smile, modern bright background, wearing clean business casual apparel" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNjipyqKQImn2TqZjB_4ozXWPZVEETmMo9nl2zvQy8octaWBjh2y3X1ZKOWe_I6GrvjOfj0YmbUR0mM-ain3gbHdYS97U5-InoFbUl6UMTyCmDr7dKYyOx7S5v62DTe7T72WBIo4qycUloFMcfDowzloow7PUG49c5XH4qVlXIdks8KN7X_QzC1r01EFXb0R7CXtNgwlTJB71Xp7_galiYZPxgS1LH_gs4F9ibp0U">
+<span class="absolute -bottom-1 -right-1 px-1 bg-surface-container text-secondary font-label-sm text-label-sm rounded-full text-[10px] leading-tight font-bold">경단인재</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-bold truncate">박*정 님 (창원 의창구 3.2km)</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">95% 일치</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">정밀부품 조립·치수측정 6년 · 현장 복귀</p>
+</div>
+</div>
+</div>
+<!-- Real-Time Price Breakdown -->
+<div class="p-space-md rounded-lg bg-surface-container flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between text-on-surface-variant font-label-md text-label-md">
+<span>기본 단가 (시간당)</span>
+<span class="font-bold text-on-surface" id="hourlyRateText">18,000원</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-md text-label-md">
+<span>투입 총 시간</span>
+<span class="font-bold text-on-surface" id="calcHoursText">4시간</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-md text-label-md">
+<span class="flex items-center gap-1">
+                중개 수수료
+                <span class="material-symbols-outlined text-xs text-on-surface-variant">info</span>
+</span>
+<span class="text-secondary font-bold">0원 (경남 소기업 지원금 전액부담)</span>
+</div>
+<div class="pt-space-xs mt-space-xs border-t border-outline-variant/30 flex items-baseline justify-between">
+<span class="font-title-md text-title-md text-on-surface font-bold">예상 총 결제금액</span>
+<div class="text-right">
+<span class="font-headline-md text-headline-md text-secondary font-extrabold" id="totalPriceText">72,000</span>
+<span class="font-body-md text-body-md text-on-surface">원 (VAT포함)</span>
+</div>
+</div>
+</div>
+<!-- Guarantees & Safe Harbor Info -->
+<div class="flex flex-col space-y-1.5 text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-1.5 text-on-surface">
+<span class="material-symbols-outlined text-secondary text-sm">verified_user</span>
+<strong>경남형 안전안심 일터보험 100% 무료 적용</strong>
+</div>
+<p class="pl-5 text-on-surface-variant">
+              투입 즉시 대인·대물 배상책임보험 및 산업재해 보장망이 자동 개시됩니다.
+            </p>
+<div class="flex items-center gap-1.5 text-on-surface pt-1">
+<span class="material-symbols-outlined text-secondary text-sm">restart_alt</span>
+<strong>불만족 시 100% 무료 재배정 보증</strong>
+</div>
+</div>
+<!-- PRIMARY DISPATCH CTA BUTTON -->
+<button class="w-full py-4 rounded-xl bg-secondary hover:bg-secondary-container active:scale-[0.99] text-on-secondary font-headline-sm text-headline-sm font-bold shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-space-sm group" onclick="submitQuickDispatch()" type="button">
+<span class="material-symbols-outlined group-hover:rotate-12 transition-transform">bolt</span>
+<span>AI 맞춤 인재 즉시 의뢰하기</span>
+</button>
+<p class="text-center font-label-sm text-label-sm text-on-surface-variant">
+            의뢰 접수 즉시 3분 내 상위 매칭 후보자에게 카카오 알림톡이 발송됩니다.
+          </p>
+</div>
+<!-- Quick Help & Hotline Banner -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">headset_mic</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">전화 의뢰 지원 센터</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">어려우시면 상담원이 대신 등록해 드립니다</span>
+</div>
+</div>
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">1588-4282</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Submission Success Modal (Hidden by default) -->
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-primary/60 backdrop-blur-sm hidden" id="dispatchSuccessModal">
+<div class="bg-surface-container-lowest rounded-2xl p-space-xl max-w-lg w-full mx-space-md shadow-xl flex flex-col items-center text-center space-y-space-md animate-in fade-in zoom-in duration-200">
+<div class="w-16 h-16 rounded-full bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-4xl">task_alt</span>
+</div>
+<div class="flex flex-col space-y-1">
+<span class="px-space-sm py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold w-fit mx-auto">의뢰 접수 완료</span>
+<h3 class="font-headline-md text-headline-md text-on-surface font-bold">경남 AI 매칭 알고리즘 가동</h3>
+<p class="font-body-md text-body-md text-on-surface-variant pt-1">
+<strong id="modalJobTitle">제조/품질 검수 보조</strong> 건이 접수되었습니다.<br>
+          설정하신 조건과 가장 부합하는 <span class="text-secondary font-bold">김*호(창원 성산구)</span> 님 외 3명에게 긴급 의뢰 호출을 전송했습니다.
+        </p>
+</div>
+<div class="w-full bg-surface-container-low rounded-xl p-space-md text-left flex flex-col space-y-space-xs font-label-md text-label-md">
+<div class="flex justify-between">
+<span class="text-on-surface-variant">의뢰 번호:</span>
+<span class="font-bold text-on-surface">GN-2025-1024-089</span>
+</div>
+<div class="flex justify-between">
+<span class="text-on-surface-variant">근무 일정:</span>
+<span class="font-bold text-on-surface">오늘 (13:00 ~ 17:00 / 4시간)</span>
+</div>
+<div class="flex justify-between">
+<span class="text-on-surface-variant">수락 목표 시간:</span>
+<span class="font-bold text-secondary">최대 18분 이내 (카카오톡 알림 대기)</span>
+</div>
+</div>
+<div class="flex gap-space-sm w-full pt-space-xs">
+<button class="flex-1 py-3 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg transition-colors" onclick="closeModal()" type="button">
+          의뢰 현황 보기
+        </button>
+<button class="flex-1 py-3 rounded-lg bg-secondary hover:bg-secondary-container text-on-secondary font-label-lg text-label-lg transition-colors font-bold" onclick="closeModal()" type="button">
+          확인
+        </button>
+</div>
+</div>
+</div>
+<!-- Client-side Micro Interactions & State Logic -->
+<script>
+    let currentHourlyRate = 18000;
+    let selectedHours = 4;
+    let currentWorkType = 'on-site';
+
+    // Time block generation (09:00 ~ 18:00 in 30min slots)
+    const timeGridEl = document.getElementById('timeGrid');
+    const totalSlots = 18; // 9 hours * 2
+    // default selection: 13:00 to 17:00 -> index 8 to 15
+    let activeSlots = new Set([8, 9, 10, 11, 12, 13, 14, 15]);
+
+    function renderTimeSlots() {
+      timeGridEl.innerHTML = '';
+      for (let i = 0; i < totalSlots; i++) {
+        const hour = Math.floor(i / 2) + 9;
+        const min = (i % 2 === 0) ? '00' : '30';
+        const isSelected = activeSlots.has(i);
+
+        const slotBtn = document.createElement('button');
+        slotBtn.type = 'button';
+        slotBtn.title = `${hour}:${min}`;
+        slotBtn.className = `h-9 rounded text-xs font-semibold transition-all flex items-center justify-center ${
+          isSelected 
+            ? 'bg-secondary text-on-secondary shadow-sm' 
+            : 'bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container'
+        }`;
+        slotBtn.innerText = min === '00' ? `${hour}h` : '·';
+        slotBtn.onclick = () => toggleSlot(i);
+        timeGridEl.appendChild(slotBtn);
+      }
+      recalcTimeAndPrice();
+    }
+
+    function toggleSlot(idx) {
+      if (activeSlots.has(idx)) {
+        if (activeSlots.size > 2) { // minimum 1 hour requirement
+          activeSlots.delete(idx);
+        }
+      } else {
+        activeSlots.add(idx);
+      }
+      renderTimeSlots();
+    }
+
+    function applyShift(type) {
+      activeSlots.clear();
+      if (type === 'morning') { // 09:00 ~ 13:00 (slots 0..7)
+        for (let i = 0; i < 8; i++) activeSlots.add(i);
+      } else if (type === 'afternoon') { // 13:00 ~ 17:00 (slots 8..15)
+        for (let i = 8; i < 16; i++) activeSlots.add(i);
+      } else if (type === 'full') { // 09:00 ~ 18:00 (slots 0..17)
+        for (let i = 0; i < 18; i++) activeSlots.add(i);
+      } else if (type === 'evening') { // 18:00 onwards mock
+        for (let i = 10; i < 18; i++) activeSlots.add(i);
+      }
+      renderTimeSlots();
+    }
+
+    function setDate(btnIndex) {
+      const chips = document.querySelectorAll('.date-chip');
+      chips.forEach((c, idx) => {
+        if (idx === btnIndex) {
+          c.className = 'date-chip py-2 px-space-sm rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md text-center border border-secondary shadow-sm';
+        } else {
+          c.className = 'date-chip py-2 px-space-sm rounded-lg bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md text-center border border-outline-variant hover:border-secondary';
+        }
+      });
+    }
+
+    function selectPreset(title, desc, rate, mode, skills) {
+      document.getElementById('jobTitle').value = title;
+      currentHourlyRate = rate;
+      setWorkType(mode);
+
+      // Re-populate skill chips
+      const container = document.getElementById('skillTagsContainer');
+      container.innerHTML = '';
+      skills.forEach(skill => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'skill-tag active px-space-sm py-1.5 rounded-full font-label-sm text-label-sm flex items-center gap-1 bg-secondary text-on-secondary shadow-sm transition-all';
+        btn.innerHTML = `<span class="material-symbols-outlined text-xs">check</span> ${skill}`;
+        btn.onclick = () => toggleSkillTag(btn);
+        container.appendChild(btn);
+      });
+
+      // append generic ones
+      const extra1 = document.createElement('button');
+      extra1.type = 'button';
+      extra1.className = 'skill-tag px-space-sm py-1.5 rounded-full font-label-sm text-label-sm flex items-center gap-1 bg-surface-container text-on-surface hover:bg-surface-container-high transition-all';
+      extra1.innerText = '인근 거주자 (자차 통근)';
+      extra1.onclick = () => toggleSkillTag(extra1);
+      container.appendChild(extra1);
+
+      recalcTimeAndPrice();
+    }
+
+    function resetCustomPreset() {
+      document.getElementById('jobTitle').value = '';
+      document.getElementById('jobTitle').focus();
+      currentHourlyRate = 15000;
+      recalcTimeAndPrice();
+    }
+
+    function setWorkType(type) {
+      currentWorkType = type;
+      const onSiteBtn = document.getElementById('toggleOnSite');
+      const remoteBtn = document.getElementById('toggleRemote');
+      const mapBox = document.getElementById('mapContextBox');
+      const regionWrapper = document.getElementById('regionSelectorWrapper');
+
+      if (type === 'on-site') {
+        onSiteBtn.className = 'px-space-md py-1.5 rounded-md font-label-md text-label-md transition-all bg-primary text-on-primary shadow-sm flex items-center gap-1.5';
+        remoteBtn.className = 'px-space-md py-1.5 rounded-md font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface flex items-center gap-1.5';
+        mapBox.classList.remove('hidden');
+        regionWrapper.style.opacity = '1';
+      } else {
+        remoteBtn.className = 'px-space-md py-1.5 rounded-md font-label-md text-label-md transition-all bg-primary text-on-primary shadow-sm flex items-center gap-1.5';
+        onSiteBtn.className = 'px-space-md py-1.5 rounded-md font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface flex items-center gap-1.5';
+        mapBox.classList.add('hidden');
+        regionWrapper.style.opacity = '0.5';
+      }
+    }
+
+    function toggleSkillTag(btn) {
+      if (btn.classList.contains('active')) {
+        btn.classList.remove('active', 'bg-secondary', 'text-on-secondary', 'shadow-sm');
+        btn.classList.add('bg-surface-container', 'text-on-surface');
+        const icon = btn.querySelector('.material-symbols-outlined');
+        if (icon) icon.remove();
+      } else {
+        btn.classList.add('active', 'bg-secondary', 'text-on-secondary', 'shadow-sm');
+        btn.classList.remove('bg-surface-container', 'text-on-surface');
+        if (!btn.querySelector('.material-symbols-outlined')) {
+          const span = document.createElement('span');
+          span.className = 'material-symbols-outlined text-xs';
+          span.innerText = 'check';
+          btn.prepend(span);
+        }
+      }
+    }
+
+    function updateLocationMap() {
+      const select = document.getElementById('regionSelect');
+      const text = select.options[select.selectedIndex].text;
+      document.getElementById('locationLabelText').innerText = text;
+    }
+
+    function recalcTimeAndPrice() {
+      selectedHours = (activeSlots.size * 0.5);
+      document.getElementById('totalWorkHoursText').innerText = selectedHours.toFixed(1).replace('.0', '');
+      document.getElementById('calcHoursText').innerText = `${selectedHours.toFixed(1).replace('.0', '')}시간`;
+      document.getElementById('hourlyRateText').innerText = `${currentHourlyRate.toLocaleString()}원`;
+
+      const total = currentHourlyRate * selectedHours;
+      document.getElementById('totalPriceText').innerText = total.toLocaleString();
+
+      // Fluctuate match score slightly for realism
+      const matchRate = Math.min(99, Math.max(92, 98 - Math.abs(4 - selectedHours)));
+      document.getElementById('matchRateText').innerText = `${matchRate}%`;
+    }
+
+    function submitQuickDispatch() {
+      const jobName = document.getElementById('jobTitle').value || '의뢰 업무';
+      document.getElementById('modalJobTitle').innerText = jobName;
+      document.getElementById('dispatchSuccessModal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('dispatchSuccessModal').classList.add('hidden');
+    }
+
+    // Initial render
+    renderTimeSlots();
+  </script>
+</div></main><footer class="w-full bg-surface-container-low text-on-surface-variant mt-margin"><div class="max-w-7xl mx-auto px-margin py-space-xl"><div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-space-md pb-space-lg"><div class="space-y-space-xs"><div class="flex items-center gap-space-sm"><span class="font-headline-sm text-headline-sm text-primary">일조각 (Il-Jogak)</span><span class="px-space-sm py-0.5 bg-surface-container text-secondary font-label-sm text-label-sm rounded-full">경남 거점 맞춤 인력 연계</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">경상남도 소상공인·중소제조기업 특화 AI 초단기 일감 및 전문 인재 매칭 솔루션</p></div><div class="flex items-center gap-space-md"><span class="font-label-md text-label-md text-on-surface">지역 협력 센터: 창원특례시 · 김해골든루트산단 · 진주상평산단 · 양산유산산단</span></div></div><div class="flex flex-col md:flex-row justify-between items-center gap-space-sm pt-space-md font-body-sm text-body-sm"><p>© 2025 일조각 (Il-Jogak) 네트워크. 경상남도 중소기업 및 소상공인 맞춤 일자리 매칭 포털.</p><div class="flex items-center gap-space-md"><a class="hover:text-on-surface transition-colors font-label-md text-label-md" href="#">이용약관</a><a class="hover:text-on-surface transition-colors font-label-md text-label-md" href="#">개인정보처리방침</a><a class="hover:text-on-surface transition-colors font-label-md text-label-md" href="#">경남 인력 운영 지침</a></div></div></div></footer></body></html>

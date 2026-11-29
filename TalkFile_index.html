@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { colors: { 'on-tertiary-fixed': '#341100', 'on-error-container': '#93000a', 'surface-variant': '#d3e4fe', 'outline-variant': '#c4c6ce', 'outline': '#74777e', 'background': '#f8f9ff', 'surface-tint': '#4a5f7f', 'on-secondary-fixed-variant': '#003ea8', 'secondary-fixed': '#dbe1ff', 'primary-fixed-dim': '#b2c8ed', 'on-surface': '#0b1c30', 'on-tertiary': '#ffffff', 'secondary': '#0051d5', 'on-primary-container': '#798fb1', 'on-error': '#ffffff', 'error': '#ba1a1a', 'error-container': '#ffdad6', 'surface': '#f8f9ff', 'on-secondary-fixed': '#00174b', 'secondary-fixed-dim': '#b4c5ff', 'inverse-on-surface': '#eaf1ff', 'tertiary-fixed-dim': '#ffb690', 'secondary-container': '#316bf3', 'tertiary-fixed': '#ffdbca', 'on-tertiary-fixed-variant': '#783200', 'surface-container-highest': '#d3e4fe', 'on-primary-fixed-variant': '#324866', 'inverse-primary': '#b2c8ed', 'primary': '#001229', 'on-tertiary-container': '#e86701', 'tertiary': '#240a00', 'on-background': '#0b1c30', 'surface-container-low': '#eff4ff', 'surface-container': '#e5eeff', 'on-primary': '#ffffff', 'primary-fixed': '#d4e3ff', 'on-secondary': '#ffffff', 'inverse-surface': '#213145', 'primary-container': '#0f2744', 'tertiary-container': '#451900', 'surface-container-lowest': '#ffffff', 'on-primary-fixed': '#021c39', 'surface-dim': '#cbdbf5', 'on-surface-variant': '#44474d', 'on-secondary-container': '#fefcff', 'surface-container-high': '#dce9ff', 'surface-bright': '#f8f9ff' }, borderRadius: { 'DEFAULT': '0.25rem', 'lg': '0.5rem', 'xl': '0.75rem', 'full': '9999px' }, spacing: { 'space-lg': '1.5rem', 'space-xs': '0.25rem', 'gutter': '1.25rem', 'space-md': '1rem', 'margin': '2rem', 'margin-mobile': '1rem', 'gutter-mobile': '0.75rem', 'space-sm': '0.5rem', 'space-xl': '2.25rem' }, fontFamily: { 'headline-lg-mobile': ['Hanken Grotesk'], 'headline-md': ['Hanken Grotesk'], 'body-sm': ['Hanken Grotesk'], 'body-md': ['Hanken Grotesk'], 'display': ['Hanken Grotesk'], 'title-md': ['Hanken Grotesk'], 'label-md': ['Hanken Grotesk'], 'label-sm': ['Hanken Grotesk'], 'body-lg': ['Hanken Grotesk'], 'headline-lg': ['Hanken Grotesk'], 'label-lg': ['Hanken Grotesk'], 'headline-sm': ['Hanken Grotesk'] }, fontSize: { 'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.01em', fontWeight: '700' }], 'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.01em', fontWeight: '700' }], 'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0', fontWeight: '400' }], 'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0', fontWeight: '400' }], 'display': ['40px', { lineHeight: '48px', letterSpacing: '-0.02em', fontWeight: '800' }], 'title-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.005em', fontWeight: '600' }], 'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.02em', fontWeight: '600' }], 'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.04em', fontWeight: '700' }], 'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0', fontWeight: '400' }], 'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.02em', fontWeight: '700' }], 'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '600' }], 'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.01em', fontWeight: '600' }] } } } };</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-space-md flex items-center justify-between"><div class="flex flex-col justify-center"><div class="flex items-center gap-space-xs"><span class="text-secondary font-headline-sm text-headline-sm tracking-tight">일조각</span><span class="px-space-xs py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">구직자</span></div><button class="flex items-center gap-0.5 text-on-surface-variant font-label-md text-label-md hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[16px] text-secondary">location_on</span><span>창원시 성산구</span><span class="material-symbols-outlined text-[14px]">expand_more</span></button></div><div class="flex items-center gap-space-xs"><button aria-label="알림" class="relative w-11 h-11 flex items-center justify-center text-on-surface hover:text-secondary transition-colors"><span class="material-symbols-outlined text-[24px]">notifications</span><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-on-tertiary-container"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-20 bg-surface"><div class="flex flex-col w-full pb-10">
+<!-- Top Summary & Delight Banner Card -->
+<section class="px-space-md pt-space-md">
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm relative overflow-hidden">
+<div class="absolute -right-6 -bottom-6 w-32 h-32 bg-secondary-fixed/30 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex items-start justify-between relative z-10">
+<div class="flex items-center gap-space-sm">
+<div class="relative w-14 h-14 rounded-full overflow-hidden bg-surface-container-high flex-shrink-0 shadow-inner">
+<img class="w-full h-full object-cover" data-alt="A dignified senior Korean male technician with silver-streaked hair, warm smile, wearing a clean industrial apron in a bright workshop in Changwon. Soft natural morning light, highly approachable, photorealistic 8k portrait." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCek6pQt45n-o7NGkjDx70b-oy5QucWC3ez3DQu_xhn752n8HGHaEwAwtd9Wtn41khRCr7IpVdOqJ6ZfB5Cp178U25D_BA_3PelcJFEwnUzJsMfZj15_igFerBA6Opkb5V2edfD-dQ7g4wiZn8tWnNdf9wmbKH9J-E7qZgPsA9_QY_l0Qh50Z0y-F_gYnN2WY-CoUZG2AxFWAErJ2VjRo0Tzqi1n4TMjgdrdWl_SCw">
+<div class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-secondary rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-[10px] text-on-secondary" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-1.5 flex-wrap">
+<h1 class="font-title-md text-title-md text-on-surface font-bold tracking-tight">김정호 님</h1>
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-surface-container-highest text-on-primary-fixed-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[12px] text-secondary">verified</span>
+                정밀가공 마이스터
+              </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">창원시 성산구 · 38년 실무경력</p>
+</div>
+</div>
+<div class="text-right flex-shrink-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">이번 주 가용 시간</span>
+<div class="flex items-baseline justify-end gap-0.5 mt-0.5">
+<span class="font-headline-md text-headline-md text-secondary font-extrabold tracking-tight" id="total-hours-val">24</span>
+<span class="font-label-md text-label-md text-secondary font-bold">시간</span>
+</div>
+</div>
+</div>
+<!-- Human Warmth Message Box -->
+<div class="mt-space-md bg-surface-container-low rounded-lg p-space-sm flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[18px]">chat_bubble</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface leading-snug flex-1">
+          시간 등록만 해두면 <span class="font-bold text-secondary">AI 알리미</span>가 딱 맞는 지역 일감을 실시간 카카오 알림톡으로 보내드려요!
+        </p>
+</div>
+</div>
+</section>
+<!-- Week Calendar Selector -->
+<section class="mt-space-lg px-space-md">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[22px]">calendar_today</span>
+<h2 class="font-title-md text-title-md text-on-surface font-bold">근무 요일 선택</h2>
+</div>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary-fixed/50 px-2 py-0.5 rounded-full font-bold">2025. 4월 2주차</span>
+</div>
+<!-- Day Buttons (Senior-friendly large touch targets) -->
+<div class="grid grid-cols-7 gap-1.5 bg-surface-container-lowest p-2 rounded-xl shadow-sm" id="weekday-selector">
+<button class="day-chip flex flex-col items-center justify-center py-2.5 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container transition-all" data-day="월" type="button">
+<span class="font-label-sm text-label-sm text-on-surface-variant">월</span>
+<span class="font-title-md text-title-md font-bold mt-0.5">14</span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary mt-1"></span>
+</button>
+<button aria-current="date" class="day-chip flex flex-col items-center justify-center py-2.5 rounded-lg bg-secondary text-on-secondary shadow-md transition-all scale-[1.02]" data-day="화" type="button">
+<span class="font-label-sm text-label-sm opacity-90">화</span>
+<span class="font-title-md text-title-md font-bold mt-0.5">15</span>
+<span class="w-1.5 h-1.5 rounded-full bg-on-secondary mt-1"></span>
+</button>
+<button class="day-chip flex flex-col items-center justify-center py-2.5 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container transition-all" data-day="수" type="button">
+<span class="font-label-sm text-label-sm text-on-surface-variant">수</span>
+<span class="font-title-md text-title-md font-bold mt-0.5">16</span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary mt-1"></span>
+</button>
+<button class="day-chip flex flex-col items-center justify-center py-2.5 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container transition-all" data-day="목" type="button">
+<span class="font-label-sm text-label-sm text-on-surface-variant">목</span>
+<span class="font-title-md text-title-md font-bold mt-0.5">17</span>
+<span class="w-1.5 h-1.5 rounded-full bg-transparent mt-1"></span>
+</button>
+<button class="day-chip flex flex-col items-center justify-center py-2.5 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container transition-all" data-day="금" type="button">
+<span class="font-label-sm text-label-sm text-on-surface-variant">금</span>
+<span class="font-title-md text-title-md font-bold mt-0.5">18</span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary mt-1"></span>
+</button>
+<button class="day-chip flex flex-col items-center justify-center py-2.5 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container transition-all" data-day="토" type="button">
+<span class="font-label-sm text-label-sm text-on-surface-variant">토</span>
+<span class="font-title-md text-title-md font-bold mt-0.5 text-secondary">19</span>
+<span class="w-1.5 h-1.5 rounded-full bg-transparent mt-1"></span>
+</button>
+<button class="day-chip flex flex-col items-center justify-center py-2.5 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container transition-all" data-day="일" type="button">
+<span class="font-label-sm text-label-sm text-on-surface-variant">일</span>
+<span class="font-title-md text-title-md font-bold mt-0.5 text-error">20</span>
+<span class="w-1.5 h-1.5 rounded-full bg-transparent mt-1"></span>
+</button>
+</div>
+</section>
+<!-- Big Touch Time Blocks -->
+<section class="mt-space-lg px-space-md">
+<div class="flex items-center justify-between mb-space-sm">
+<div>
+<h2 class="font-title-md text-title-md text-on-surface font-bold">화요일(15일) 가용 시간대</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">터치하여 원하는 시간을 쉽게 고르세요</p>
+</div>
+<div class="px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+<span id="selected-day-hours">8시간 선택됨</span>
+</div>
+</div>
+<!-- Time Preset Cards (High tactile clarity) -->
+<div class="flex flex-col gap-2.5">
+<!-- Morning Part (Active) -->
+<button class="time-block-btn active w-full text-left p-space-md rounded-xl bg-secondary text-on-secondary shadow-md flex items-center justify-between transition-all transform active:scale-[0.99]" data-hours="4" type="button">
+<div class="flex items-center gap-space-sm">
+<div class="w-11 h-11 rounded-lg bg-surface-container-lowest/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-[26px] text-on-secondary">wb_sunny</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm font-bold">오전 집중 파트</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-lowest text-secondary font-label-sm text-label-sm font-bold">인기</span>
+</div>
+<p class="font-body-md text-body-md opacity-90 mt-0.5">08:30 ~ 12:30 (4시간)</p>
+</div>
+</div>
+<div class="w-7 h-7 rounded-full bg-on-secondary text-secondary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[20px] font-bold">check</span>
+</div>
+</button>
+<!-- Afternoon Part (Active) -->
+<button class="time-block-btn active w-full text-left p-space-md rounded-xl bg-secondary text-on-secondary shadow-md flex items-center justify-between transition-all transform active:scale-[0.99]" data-hours="4" type="button">
+<div class="flex items-center gap-space-sm">
+<div class="w-11 h-11 rounded-lg bg-surface-container-lowest/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-[26px] text-on-secondary">light_mode</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm font-bold">오후 파트</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-lowest text-secondary font-label-sm text-label-sm font-bold">연계 추천</span>
+</div>
+<p class="font-body-md text-body-md opacity-90 mt-0.5">13:00 ~ 17:00 (4시간)</p>
+</div>
+</div>
+<div class="w-7 h-7 rounded-full bg-on-secondary text-secondary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[20px] font-bold">check</span>
+</div>
+</button>
+<!-- Night Part (Inactive) -->
+<button class="time-block-btn inactive w-full text-left p-space-md rounded-xl bg-surface-container-lowest text-on-surface shadow-sm flex items-center justify-between transition-all hover:bg-surface-container-low active:scale-[0.99]" data-hours="3" type="button">
+<div class="flex items-center gap-space-sm">
+<div class="w-11 h-11 rounded-lg bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[26px] text-on-surface-variant">nights_stay</span>
+</div>
+<div>
+<span class="font-headline-sm text-headline-sm font-bold">야간 / 잔업 집중</span>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">18:00 ~ 21:00 (3시간 · 가산수당)</p>
+</div>
+</div>
+<div class="w-7 h-7 rounded-full bg-surface-container-high text-outline flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</div>
+</button>
+</div>
+<!-- 30-min custom detail dropdown accordion -->
+<div class="mt-space-sm bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<button class="w-full flex items-center justify-between text-left" id="custom-time-toggle" type="button">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">tune</span>
+<span class="font-label-lg text-label-lg text-on-surface font-bold">30분 단위로 세밀하게 설정하기</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] transition-transform" id="custom-time-chevron">expand_more</span>
+</button>
+<!-- 30min slot matrix (collapsible) -->
+<div class="hidden mt-space-md pt-space-sm" id="custom-time-content">
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-2">원하는 시간 칸을 직접 눌러 활성화하세요.</p>
+<div class="grid grid-cols-4 gap-1.5 text-center">
+<button class="py-2 rounded bg-secondary text-on-secondary font-label-sm text-label-sm font-bold" type="button">08:30</button>
+<button class="py-2 rounded bg-secondary text-on-secondary font-label-sm text-label-sm font-bold" type="button">09:00</button>
+<button class="py-2 rounded bg-secondary text-on-secondary font-label-sm text-label-sm font-bold" type="button">09:30</button>
+<button class="py-2 rounded bg-secondary text-on-secondary font-label-sm text-label-sm font-bold" type="button">10:00</button>
+<button class="py-2 rounded bg-secondary text-on-secondary font-label-sm text-label-sm font-bold" type="button">10:30</button>
+<button class="py-2 rounded bg-secondary text-on-secondary font-label-sm text-label-sm font-bold" type="button">11:00</button>
+<button class="py-2 rounded bg-secondary text-on-secondary font-label-sm text-label-sm font-bold" type="button">11:30</button>
+<button class="py-2 rounded bg-secondary text-on-secondary font-label-sm text-label-sm font-bold" type="button">12:00</button>
+<button class="py-2 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm" type="button">12:30 (휴게)</button>
+<button class="py-2 rounded bg-secondary text-on-secondary font-label-sm text-label-sm font-bold" type="button">13:00</button>
+<button class="py-2 rounded bg-secondary text-on-secondary font-label-sm text-label-sm font-bold" type="button">13:30</button>
+<button class="py-2 rounded bg-secondary text-on-secondary font-label-sm text-label-sm font-bold" type="button">14:00</button>
+</div>
+</div>
+</div>
+<!-- Repeat Weekly Switch -->
+<div class="mt-space-sm bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed/50 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[22px]">update</span>
+</div>
+<div>
+<span class="font-title-md text-title-md text-on-surface font-bold block">매주 같은 요일에 반복</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">매번 새로 등록할 필요 없이 고정 일정으로 유지돼요</span>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" id="repeat-weekly-toggle" type="checkbox">
+<div class="w-13 h-7 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-slate-300 after:border after:rounded-full after:h-6 after:w-6 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</section>
+<!-- Work Mode & Distance Radius -->
+<section class="mt-space-lg px-space-md">
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-md">
+<!-- Work Style Segmented Switch -->
+<div>
+<div class="flex items-center gap-1.5 mb-2">
+<span class="material-symbols-outlined text-secondary text-[22px]">badge</span>
+<h2 class="font-title-md text-title-md text-on-surface font-bold">근무 형태</h2>
+</div>
+<div class="grid grid-cols-3 gap-2 p-1 bg-surface-container-low rounded-xl">
+<button class="work-mode-btn py-3 px-2 rounded-lg bg-surface-container-lowest text-secondary shadow-sm font-label-lg text-label-lg font-bold flex flex-col items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[20px]">storefront</span>
+            현장 출근
+          </button>
+<button class="work-mode-btn py-3 px-2 rounded-lg text-on-surface-variant font-label-lg text-label-lg font-bold flex flex-col items-center gap-1 hover:text-on-surface" type="button">
+<span class="material-symbols-outlined text-[20px]">laptop_mac</span>
+            원격 재택
+          </button>
+<button class="work-mode-btn py-3 px-2 rounded-lg text-on-surface-variant font-label-lg text-label-lg font-bold flex flex-col items-center gap-1 hover:text-on-surface" type="button">
+<span class="material-symbols-outlined text-[20px]">all_inclusive</span>
+            둘 다 가능
+          </button>
+</div>
+</div>
+<!-- Distance Radius Slider & Living Context -->
+<div class="pt-space-sm border-t border-surface-container">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">near_me</span>
+<span class="font-label-lg text-label-lg text-on-surface font-bold">출퇴근 희망 반경</span>
+</div>
+<span class="font-label-md text-label-md font-bold px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant" id="radius-badge">10km 이내</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-3">
+          내 거주지 <span class="font-bold text-on-surface">창원시 의창구 봉곡동</span> 기준
+        </p>
+<!-- Touch-friendly slider -->
+<input class="w-full h-2.5 bg-surface-variant rounded-lg appearance-none cursor-pointer accent-secondary" id="commute-range" max="25" min="3" step="1" type="range" value="10">
+<div class="flex justify-between items-center text-on-surface-variant font-label-sm text-label-sm mt-2">
+<span>도보/인근 (3km)</span>
+<span class="font-bold text-secondary">대중교통 30분권 (10km)</span>
+<span>창원/마산 전역 (25km)</span>
+</div>
+<!-- Static Regional Map Preview -->
+<div class="mt-space-md rounded-xl overflow-hidden relative shadow-inner">
+<div class="w-full h-32 bg-cover bg-center" data-location="Changwon Bonggok-dong, South Korea" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA5iHi-mQ0vPNZgepoD6nZaPptXpRXAxjGDBl2EOpkEGj8dZFLJbiBDqawzyjAgwrRK4kWeG4lFa63lWWpScfG8UaFVKExhcVxS4lFBTHD_klEpgGmIdC9Yf70Coq_U9zhh13Vakrzxcu7VSKQbu9h4qezL_XF8uhn4P96eyxLdNlQZ2t7uASS9c9_eaWRl9SERuwMqroIZLaeWhJxHBpguIkEWUkL61uXVmLjx9QM')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent flex items-end p-space-sm">
+<div class="flex items-center gap-1.5 text-on-primary">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">route</span>
+<span class="font-label-sm text-label-sm">성산국가산업단지 · 창원중앙역 반경 약 20분 소요</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Minimum Expected Hourly Wage Section -->
+<section class="mt-space-lg px-space-md">
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[22px]">payments</span>
+<h2 class="font-title-md text-title-md text-on-surface font-bold">희망 최소 시급</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">주휴수당 별도 협의</span>
+</div>
+<!-- Stepper Input Display -->
+<div class="flex items-center justify-between bg-surface-container-low rounded-xl p-2.5">
+<button class="w-12 h-12 rounded-lg bg-surface-container-lowest text-on-surface flex items-center justify-center shadow-sm active:scale-95 transition-transform" id="wage-minus" type="button">
+<span class="material-symbols-outlined text-[24px]">remove</span>
+</button>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md text-on-surface font-extrabold tracking-tight" id="wage-display">18,000</span>
+<span class="font-title-md text-title-md text-on-surface font-bold">원</span>
+</div>
+<button class="w-12 h-12 rounded-lg bg-surface-container-lowest text-on-surface flex items-center justify-center shadow-sm active:scale-95 transition-transform" id="wage-plus" type="button">
+<span class="material-symbols-outlined text-[24px]">add</span>
+</button>
+</div>
+<!-- Regional Calculation Guide Tip -->
+<div class="mt-space-sm p-space-sm bg-surface-container rounded-lg flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px] flex-shrink-0 mt-0.5">lightbulb</span>
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+          경남 정밀가공 표준 권장 시급(16,500원) 대비 <strong class="text-secondary font-bold">+1,500원</strong> 높게 설정되어 있습니다. 베테랑 마이스터 칭호로 빠른 일감 수락이 예상됩니다.
+        </p>
+</div>
+</div>
+</section>
+<!-- Sticky Bottom Trigger Section -->
+<section class="mt-space-xl px-space-md">
+<div class="bg-surface-container-lowest/90 backdrop-blur-md rounded-2xl p-space-md shadow-md flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm px-1">
+<span>선택 가용시간: <strong class="text-on-surface">주 24시간</strong></span>
+<span>예상 주급: <strong class="text-secondary font-bold">약 432,000원</strong></span>
+</div>
+<button class="w-full h-14 rounded-xl bg-secondary text-on-secondary font-headline-sm text-headline-sm font-bold flex items-center justify-center gap-2 shadow-lg hover:bg-secondary-container transition-all active:scale-[0.98]" id="submit-btn" type="button">
+<span>가용 시간 등록 완료 및 맞춤 일감 찾기</span>
+<span class="material-symbols-outlined text-[22px]">arrow_forward</span>
+</button>
+<p class="text-center font-label-sm text-label-sm text-on-surface-variant mt-1 flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-secondary">verified_user</span>
+        가용시간 변경은 언제든 1초 만에 취소/수정할 수 있어요
+      </p>
+</div>
+</section>
+</div>
+<script>
+  // Simple Interactive Handlers for Senior-friendly tactile feel
+  (function initSchedulePicker() {
+    // 1. Day Selector Toggle
+    const dayButtons = document.querySelectorAll('#weekday-selector .day-chip');
+    dayButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        dayButtons.forEach(b => {
+          b.className = 'day-chip flex flex-col items-center justify-center py-2.5 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container transition-all';
+          const subDot = b.querySelector('span:last-child');
+          if (subDot) subDot.classList.replace('bg-on-secondary', 'bg-secondary');
+        });
+        btn.className = 'day-chip flex flex-col items-center justify-center py-2.5 rounded-lg bg-secondary text-on-secondary shadow-md transition-all scale-[1.02]';
+        const activeDot = btn.querySelector('span:last-child');
+        if (activeDot) activeDot.classList.replace('bg-secondary', 'bg-on-secondary');
+      });
+    });
+
+    // 2. Time Block Selection Toggle
+    const timeBlocks = document.querySelectorAll('.time-block-btn');
+    const selectedDayHoursEl = document.getElementById('selected-day-hours');
+    const totalHoursValEl = document.getElementById('total-hours-val');
+
+    function updateCalculatedHours() {
+      let activeHours = 0;
+      timeBlocks.forEach(btn => {
+        if (btn.classList.contains('active')) {
+          activeHours += parseInt(btn.dataset.hours || '0', 10);
+        }
+      });
+      if (selectedDayHoursEl) selectedDayHoursEl.textContent = activeHours + '시간 선택됨';
+      if (totalHoursValEl) totalHoursValEl.textContent = (16 + activeHours); // base 16 + today's
+    }
+
+    timeBlocks.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const isActive = btn.classList.contains('active');
+        const iconContainer = btn.querySelector('div:last-child');
+        const iconSpan = iconContainer.querySelector('span');
+
+        if (isActive) {
+          btn.classList.remove('active', 'bg-secondary', 'text-on-secondary', 'shadow-md');
+          btn.classList.add('inactive', 'bg-surface-container-lowest', 'text-on-surface', 'shadow-sm');
+          iconContainer.className = 'w-7 h-7 rounded-full bg-surface-container-high text-outline flex items-center justify-center';
+          iconSpan.textContent = 'add';
+          const badge = btn.querySelector('.bg-surface-container-lowest');
+          if (badge) {
+            badge.classList.replace('bg-surface-container-lowest', 'bg-surface-container');
+            badge.classList.replace('text-secondary', 'text-on-surface-variant');
+          }
+        } else {
+          btn.classList.remove('inactive', 'bg-surface-container-lowest', 'text-on-surface', 'shadow-sm');
+          btn.classList.add('active', 'bg-secondary', 'text-on-secondary', 'shadow-md');
+          iconContainer.className = 'w-7 h-7 rounded-full bg-on-secondary text-secondary flex items-center justify-center shadow-sm';
+          iconSpan.textContent = 'check';
+          const badge = btn.querySelector('.bg-surface-container');
+          if (badge) {
+            badge.classList.replace('bg-surface-container', 'bg-surface-container-lowest');
+            badge.classList.replace('text-on-surface-variant', 'text-secondary');
+          }
+        }
+        updateCalculatedHours();
+      });
+    });
+
+    // 3. Custom 30-min Toggle
+    const customToggleBtn = document.getElementById('custom-time-toggle');
+    const customContent = document.getElementById('custom-time-content');
+    const chevronIcon = document.getElementById('custom-time-chevron');
+    if (customToggleBtn && customContent) {
+      customToggleBtn.addEventListener('click', () => {
+        const isHidden = customContent.classList.contains('hidden');
+        if (isHidden) {
+          customContent.classList.remove('hidden');
+          chevronIcon.style.transform = 'rotate(180deg)';
+        } else {
+          customContent.classList.add('hidden');
+          chevronIcon.style.transform = 'rotate(0deg)';
+        }
+      });
+    }
+
+    // 4. Work Mode Segmented Controls
+    const modeButtons = document.querySelectorAll('.work-mode-btn');
+    modeButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        modeButtons.forEach(b => {
+          b.className = 'work-mode-btn py-3 px-2 rounded-lg text-on-surface-variant font-label-lg text-label-lg font-bold flex flex-col items-center gap-1 hover:text-on-surface';
+        });
+        btn.className = 'work-mode-btn py-3 px-2 rounded-lg bg-surface-container-lowest text-secondary shadow-sm font-label-lg text-label-lg font-bold flex flex-col items-center gap-1';
+      });
+    });
+
+    // 5. Commute Range Slider
+    const commuteSlider = document.getElementById('commute-range');
+    const radiusBadge = document.getElementById('radius-badge');
+    if (commuteSlider && radiusBadge) {
+      commuteSlider.addEventListener('input', (e) => {
+        radiusBadge.textContent = e.target.value + 'km 이내';
+      });
+    }
+
+    // 6. Wage Stepper (+ / - 500원)
+    let currentWage = 18000;
+    const wageDisplay = document.getElementById('wage-display');
+    const minusBtn = document.getElementById('wage-minus');
+    const plusBtn = document.getElementById('wage-plus');
+
+    if (minusBtn && plusBtn && wageDisplay) {
+      minusBtn.addEventListener('click', () => {
+        if (currentWage > 10000) {
+          currentWage -= 500;
+          wageDisplay.textContent = currentWage.toLocaleString('ko-KR');
+        }
+      });
+      plusBtn.addEventListener('click', () => {
+        currentWage += 500;
+        wageDisplay.textContent = currentWage.toLocaleString('ko-KR');
+      });
+    }
+
+    // 7. Instant Submission Delight Toast Feedback
+    const submitBtn = document.getElementById('submit-btn');
+    if (submitBtn) {
+      submitBtn.addEventListener('click', () => {
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<span class="material-symbols-outlined animate-spin text-[22px]">progress_activity</span><span>맞춤 일감 매칭 중...</span>';
+        setTimeout(() => {
+          submitBtn.classList.replace('bg-secondary', 'bg-surface-container-highest');
+          submitBtn.classList.replace('text-on-secondary', 'text-on-surface');
+          submitBtn.innerHTML = '<span class="material-symbols-outlined text-secondary text-[22px]">check_circle</span><span>등록 완료! 카카오톡을 확인해주세요</span>';
+        }, 900);
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(15,39,68,0.06)]" data-active-classes="text-secondary font-label-md"><div class="flex items-center justify-around h-20 px-space-xs"><a class="flex flex-col items-center justify-center gap-1 min-w-[70px] h-12 text-on-surface-variant transition-colors" data-path="custom-jobs" href="#"><span class="material-symbols-outlined text-[26px]">work</span><span class="font-label-sm text-label-sm tracking-tight">맞춤 일감</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-1 min-w-[70px] h-12 transition-colors text-secondary font-label-md" data-path="availability-schedule" href="index.html"><span class="material-symbols-outlined text-[26px]">calendar_month</span><span class="font-label-sm text-label-sm tracking-tight">내 가용시간</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[70px] h-12 text-on-surface-variant transition-colors" data-path="skills-verification" href="#"><span class="material-symbols-outlined text-[26px]">verified</span><span class="font-label-sm text-label-sm tracking-tight">실무인증</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[70px] h-12 text-on-surface-variant transition-colors" data-path="assignment-settlement" href="daily-settlement-history.html"><span class="material-symbols-outlined text-[26px]">account_balance_wallet</span><span class="font-label-sm text-label-sm tracking-tight">배정/정산</span></a></div></nav></body></html>
